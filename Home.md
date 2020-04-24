@@ -2,7 +2,7 @@ Welcome to the WaapiCommandAddons wiki!
 
 # How to Install
 Copy following 2 files to %WWISEROOT%\Authoring\Data\Add-ons\Commands  
-(If there isn't exist, create as new folders.)
+(If there isn't existed, create as new folders.)
 * WaapiCommandAddons.exe
 * WaapiCommandAddons.json
 
