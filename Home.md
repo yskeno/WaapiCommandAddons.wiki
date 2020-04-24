@@ -1,5 +1,18 @@
 Welcome to the WaapiCommandAddons wiki!
 
+# How to Install
+Copy following 2 files to %WWISEROOT%\Authoring\Data\Add-ons\Commands
+If there isn't exist, create as new folders.
+* WaapiCommandAddons.exe
+* WaapiCommandAddons.json
+
+# Functions
+### Remote Connection
+
+
+### Convert Container
+
+# Files
 ## WaapiCommandAddons.exe
 WaapiCommandAddons \<command\> \<options\>  
 **Command & Options:**  
@@ -18,3 +31,6 @@ r, --remote|\<Connect/Disconnect\>|\<option:IP Address\>|Remote connection funct
 | |SwitchContainer||Convert to SqitchContainer
 | |RandomContainer||Convert to RandomContainer
 | |SequenceContainer||Convert to SequenceContainer
+
+## WaapiCommandAddons.json
+Wwise Command Addons Setting File.
